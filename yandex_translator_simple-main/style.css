@@ -1,0 +1,163 @@
+*
+{
+    margin: 0;
+    text-decoration: none;
+}
+
+body
+{
+    background-color: #f5f5fa;
+}
+
+.blocks
+{
+    margin-top: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    align-self: center;
+    gap: 30px;
+}
+
+.buttons
+{
+    text-align: center;
+    width: 80px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.buttons h3
+{
+    margin-bottom: 20px;
+}
+
+.nav
+{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.icon img
+{
+    width: 50px;
+}
+
+.elem 
+{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.elem img
+{
+    width: 24px;
+    height: 24px;
+}
+
+.main
+{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.history
+{
+    width: 1148px;
+    height: 84px;
+}
+
+.history-blocks
+{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.history h2
+{
+    margin-bottom: 10px;
+}
+
+.history-block
+{
+    background-color: #e5ebf1;
+    border-radius: 10px;
+}
+
+.history-block .upper
+{
+    margin-top: 12px;
+    margin-left: 12px;
+    margin-right: 12px;
+    font-weight:550;
+    font-family: sans-serif;
+}
+
+.history-block .lower
+{
+    margin-bottom: 12px;
+    margin-left: 12px;
+    margin-right: 12px;
+    opacity: 60%;
+}
+
+.input
+{
+    align-self: flex-start;
+    justify-content: flex-start;
+    margin-bottom: 10px;
+}
+
+hr {
+    opacity: 40%;
+}
+
+.lang-choose
+{
+    width: 570px;
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.input-area
+{
+    width: 570px;
+    height: 293px;
+    background-color: #ffffff;
+    border-radius: 20px;
+}
+
+.input-text
+{
+    font-size: 30px;
+    color: #002033;
+    opacity: 40%;
+    margin-left: 30px;
+}
+
+.result
+{
+    align-self: flex-start;
+    width: 570px;
+    height: 293px;
+    background-color: #d8ecfc;
+    border-radius: 20px;
+}
+
+.translator
+{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
